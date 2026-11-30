@@ -22,14 +22,15 @@
 
 <h2 id="sobre">Sobre</h2>
 <p>O <b>Robo Ofertas TH</b> é um programa de uso pessoal que roda no computador do dono do canal
-<b>Ofertas TH</b>. Ele monta vídeos curtos sobre promoções de tecnologia e utilidades para casa e os
-publica no canal do YouTube do próprio dono, usando a YouTube Data API.</p>
+<b>Ofertas TH</b>. Ele monta vídeos curtos sobre promoções e os
+publica nas contas do próprio dono: o canal do YouTube (YouTube Data API), o perfil do Instagram e a Página
+do Facebook (API Graph da Meta).</p>
 <p>O app não é oferecido ao público: o único usuário é o dono do canal, que autoriza o acesso à própria conta.</p>
 <p>Canais do Ofertas TH: <a href="https://t.me/ofertasdoTH">Telegram</a> ·
 <a href="https://www.youtube.com/channel/UCh9pAnbzigemVUtaXICiJBw">YouTube</a></p>
 
 <h2 id="privacidade">Política de Privacidade</h2>
-<p><i>Atualizada em 2 de novembro de 2026.</i></p>
+<p><i>Atualizada em 29 de novembro de 2026.</i></p>
 
 <h3>Que dados o app acessa</h3>
 <p>Com a autorização do usuário pelo Google (OAuth), o app usa as permissões:</p>
@@ -38,11 +39,18 @@ publica no canal do YouTube do próprio dono, usando a YouTube Data API.</p>
   <li><b>youtube.readonly</b>: ler o nome do canal e o número de inscritos, para confirmar que o canal certo foi conectado.</li>
 </ul>
 <p>O app não lê e-mails, contatos, comentários, histórico de visualização nem qualquer outro dado da conta Google.</p>
+<p>Com a autorização do dono pela Meta, o app usa o acesso para:</p>
+<ul>
+  <li><b>Instagram</b>: publicar Reels e Stories no perfil do dono e ler nome, número de seguidores e o endereço da publicação feita;</li>
+  <li><b>Página do Facebook</b> (pages_show_list, pages_read_engagement e pages_manage_posts): publicar vídeos na Página Ofertas TH, ler o nome e o número de seguidores dela e conferir se a publicação deu certo.</li>
+</ul>
+<p>O app não lê mensagens, comentários nem dados pessoais de seguidores do Instagram ou do Facebook.</p>
 
 <h3>Como os dados são usados e guardados</h3>
 <ul>
-  <li>Os tokens de acesso do Google ficam guardados <b>apenas no computador do dono</b>, em um arquivo local. Não são enviados a nenhum servidor nosso nem a terceiros.</li>
-  <li>O nome do canal e o número de inscritos são usados só para mostrar ao dono qual canal está conectado.</li>
+  <li>Os tokens de acesso do Google e da Meta ficam guardados <b>apenas no computador do dono</b>, em um arquivo local. São usados só para falar com o Google e com a Meta, respectivamente, e não são enviados a mais ninguém.</li>
+  <li>O nome do canal e o número de inscritos são usados só para mostrar ao dono qual canal está conectado; o mesmo vale para o perfil e a Página.</li>
+  <li>Para publicar no Instagram, o vídeo fica por alguns minutos em um endereço público do GitHub e depois é apagado dali.</li>
   <li>O app não vende, não compartilha e não usa dados da conta para publicidade.</li>
   <li>O app não guarda dados de outras pessoas nem de espectadores do canal.</li>
 </ul>
@@ -55,21 +63,27 @@ publica no canal do YouTube do próprio dono, usando a YouTube Data API.</p>
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>,
 incluindo os requisitos de Uso Limitado.</p>
 
-<h3>Como cancelar o acesso</h3>
+<h3>Serviços da Meta</h3>
+<p>As publicações no Instagram e no Facebook usam a API da Meta e seguem os
+<a href="https://www.facebook.com/legal/terms">Termos de Serviço</a> e a
+<a href="https://www.facebook.com/privacy/policy/">Política de Privacidade da Meta</a>.</p>
+
+<h3>Como cancelar o acesso e apagar os dados</h3>
 <p>Você pode tirar o acesso do app a qualquer momento em
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Ao fazer isso, o token guardado no computador deixa de funcionar.
-Para apagar os dados locais, basta excluir o arquivo de token da pasta do app.</p>
+No Facebook e no Instagram, o acesso é retirado nas configurações da conta ou do portfólio empresarial da Meta.
+Para apagar os dados locais, basta excluir os tokens da pasta do app. Pedidos de exclusão também podem ser feitos pelo contato abaixo.</p>
 
 <h3>Contato</h3>
 <p>Dúvidas sobre privacidade: <a href="mailto:sradpvp@gmail.com">sradpvp@gmail.com</a>.</p>
 
 <h2 id="termos">Termos de Uso</h2>
-<p><i>Atualizados em 2 de novembro de 2026.</i></p>
+<p><i>Atualizados em 29 de novembro de 2026.</i></p>
 <ol>
-  <li>O Robo Ofertas TH é uma ferramenta pessoal, usada apenas pelo dono do canal Ofertas TH, para publicar vídeos no próprio canal.</li>
+  <li>O Robo Ofertas TH é uma ferramenta pessoal, usada apenas pelo dono do canal Ofertas TH, para publicar vídeos nas próprias contas.</li>
   <li>O conteúdo publicado (vídeos sobre promoções) é de responsabilidade do dono do canal e segue os
-    <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e as Diretrizes da Comunidade.</li>
-  <li>Os vídeos podem ter narração gerada por inteligência artificial; isso é informado no próprio vídeo e na publicação.</li>
+    <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>, os <a href="https://www.facebook.com/legal/terms">Termos da Meta</a> e as regras da comunidade de cada rede.</li>
+  <li>Os vídeos podem ter narração gerada por inteligência artificial; isso é informado na publicação.</li>
   <li>Os preços mostrados nos vídeos são do dia da gravação e podem mudar.</li>
   <li>O app é oferecido "como está", sem garantia de funcionamento contínuo.</li>
 </ol>
